@@ -49,6 +49,8 @@ Player: shop / merchants
 Cipfried: You can buy and sell goods from merchants. To do so, simply talk to them and ask them for a trade. They will gladly show you their offers and also the things they buy from you.  
 Player: equipment  
 Cipfried: You can buy equipment from the merchants in this village once you earned some gold. Some monsters also carry equipment pieces with them.  
+Player: heal / help (current HP below 185)
+Cipfried: Let me heal your wounds.
 Player: heal  
 Cipfried: You aren't looking really bad, Player. I can only help in cases of real emergencies. Raise your health simply by eating food.  
 Player: food  
