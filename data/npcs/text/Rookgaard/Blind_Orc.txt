@@ -1,4 +1,4 @@
-Player: hi
+Player: hi / hello
 Blind Orc: Buta humak!
 Player: charach (hi)
 Blind Orc: Ikem Charach maruk.
