@@ -13,7 +13,7 @@ Dallheim: He has been on this island as long as me.
 Player: Amber  
 Dallheim: I don't trust her.  
 Player: bank  
-Dallheim: Before you fight monsters, deposit your money there. If you die, you won't lose it if it's save in the bank.  
+Dallheim: Before you fight monsters, deposit your money there. If you die, you won't lose it if it's safe in the bank.  
 Player: banor  
 Dallheim: The heavenly warrior! Hail to him!  
 Player: bear  
@@ -128,6 +128,8 @@ Player: wolf / wolv
 Dallheim: You need a stronger weapon than the starter club to kill wolves. Maybe a sabre or a short sword will do.  
 Player: Zerbrus  
 Dallheim: He's guarding the west bridge. Not that a real threat would lurk on the other side.  
+Player: Zirella  
+Dallheim: Nice old lady.  
 Player: hint  
 Dallheim: Use the shortcuts 'SHIFT' to look, 'CTRL' for use and 'ALT' for attack when clicking on an object or player.  
 Player: hint  
