@@ -81,3 +81,5 @@ Seymour: Good bye! And remember: No running up and down in the academy!
 Player: Hi  
 Seymour: Hello, Player. What do you need?  
 Seymour: Good bye! And remember: No running up and down in the academy!  
+Player: Hints
+Seymour: Baking bread is rather complex. First of all you need a scythe to harvest wheat. Then you use the wheat with a millstone to get flour. ... This can be be used on water to get dough, which can be used on an oven to bake bread. Use milk instead of water to get cake dough.
