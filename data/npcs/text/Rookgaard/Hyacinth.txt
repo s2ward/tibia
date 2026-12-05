@@ -64,7 +64,7 @@ Player: santiago
 Hyacinth: He does a good job out there.  
 Player: Seymour  
 Hyacinth: He has some inner devils that torture him.  
-Player: the oracle  
+Player: the oracle / oracle  
 Hyacinth: The oracle will lead you to your destiny once you are level 8.  
 Player: destiny  
 Hyacinth: Who knows what it will be? Only time will show.  
@@ -143,11 +143,11 @@ Player: equipment / backpack / rope / shovel / armor / shield / helmet / fishing
 Hyacinth: You'll have to buy that from the merchants in town. I'm just a simple druid and healer.  
 Player: weapon  
 Hyacinth: I don't care much about weapons.  
-Player: cookies / food / blueberries  
+Player: cookies / cookie / food / blueberries / blueberry  
 Hyacinth: Are you hungry? I'm sorry, I have no food here.  
 Player: dungeon  
 Hyacinth: The dungeons are dangerous for inexperienced adventurers.  
-Player: how are you?  
+Player: how are you? / how are you  
 Hyacinth: Thank the gods, I'm fine.  
 Player: thank  
 Hyacinth: You're welcome, Leonardo Dikarpio.  
@@ -155,11 +155,11 @@ Player: magic
 Hyacinth: I'm one of the few magic users on this isle. I can sense a follower of the dark path of magic hiding somewhere in the depths of the dungeons.  
 Player: amber  
 Hyacinth: I saw her stranding with her raft.  
-Player: spells  
+Player: spells / spell  
 Hyacinth: I can't teach you magic. On the mainland you will learn spells early enough.  
 Player: monster  
 Hyacinth: Most of the so-called monsters of this isle are only creatures of the gods. There are some beasts that are truly monstrous on the mainland.  
-Player: vial / deposit  
+Player: vial / deposit / flask  
 Hyacinth: I'll pay you 5 gold for every empty vial and potion flask. Just ask me for a trade.  
 Player: bye / farewell  
 Hyacinth: May Crunor bless you.  
