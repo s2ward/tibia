@@ -90,7 +90,7 @@ Cipfried: Sorcerers are elemental magicians. They have mastered fire, energy and
 Player: Oracle  
 Cipfried: You can find the oracle on the top floor of the academy, just above Seymour. Go there when you are level 8 to find your destiny.  
 Player: vocation  
-Cipfried: There are four vocations in Tibia: knight, sorcerer, paladin or druid. Each vocation has its unique special abilities.  
+Cipfried: There are five vocations in Tibia: knight, paladin, monk, sorcerer or druid. Each vocation has its unique special abilities.
 Player: destiny  
 Cipfried: Your near destiny will be to choose a vocation once you are level 8. Whether you will become a knight, sorcerer, paladin or druid is a big decision!  
 Player: potion  
@@ -204,4 +204,8 @@ Cipfried: The leader of a party has the option to distribute gathered experience
 Player: hint  
 Cipfried: There is nothing more I can tell you. If you are still in need of some hints, I can repeat them for you.  
 Player: bye / farewell  
-Cipfried: Farewell, Player!  
+Cipfried: Farewell, Player!
+
+(Observed in public chat; NPC-channel starting focus was not recorded.)
+Player: bye
+Cipfried: Well, bye then.
