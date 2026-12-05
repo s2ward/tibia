@@ -30,3 +30,7 @@ Player: futchi (bye)
 Blind Orc: Futchi!
 Player: (vanish)
 Blind Orc: Futchi.
+
+(One recorded response; starting focus and offer state were not recorded.)
+Player: trade
+Blind Orc: Uh?
