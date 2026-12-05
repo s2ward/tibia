@@ -147,7 +147,7 @@ Player: cookies / cookie / food / blueberries / blueberry
 Hyacinth: Are you hungry? I'm sorry, I have no food here.  
 Player: dungeon  
 Hyacinth: The dungeons are dangerous for inexperienced adventurers.  
-Player: how are you?  
+Player: how are you? / how are you  
 Hyacinth: Thank the gods, I'm fine.  
 Player: thank  
 Hyacinth: You're welcome, Leonardo Dikarpio.  
