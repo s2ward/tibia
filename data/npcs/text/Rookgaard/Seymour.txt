@@ -6,30 +6,32 @@ Player: Hi
 Seymour: Hello, Player. What do you need?  
 Player: Gods  
 Seymour: You can learn much about Tibia's gods in our library.  
-Player: Help / Hints  
-Seymour: I can assist you with my advice.  
+Player: Help / student / information
+Seymour: Well, I could give you valuable lessons or some general hints about the game, or a small quest if you're interested.
+Player: Hints
+Seymour: I can assist you with my advice.
 Player: Advice  
 Seymour: Read the blackboard for some hints and visit the training center in the cellar.  
 Player: Training / Cellar  
 Seymour: You can try some basic things down there, but don't challenge the monsters in our arena if you are inexperienced.  
-Player: Monsters  
-Seymour: You can learn about Tibia's monsters in our library.  
-Player: Job  
-Seymour: I am the master of this fine academy.  
-Player: Academy  
-Seymour: Our academy has a library, a training center in the cellars and the oracle upstairs.  
-Player: Library  
-Seymour: Go and read our books. Ignorance may mean death, so be careful.  
-Player: Name  
-Seymour: My name is Seymour, but to you I am 'Sir' Seymour.  
+Player: Monsters / monster
+Seymour: Good monsters to start hunting are rats. They live in the sewers below the village.
+Player: job
+Seymour: I'm the master of this fine academy, giving lessons to my students.
+Player: academy
+Seymour: The academy is the building you are standing in. We have a library, a bank and the room of the oracle.
+Player: library
+Seymour: There are many books in the bookcases around you, unless some naughty kids stole them again. Read them for more and detailed information.
+Player: name
+Seymour: My name is Seymour, but for you I am 'Sir' Seymour.
 Player: Time  
 Seymour: It is 8:26 pm, so you are late. Hurry!  
 Player: King  
 Seymour: Hail to King Tibianus! Long live our king! Not that he cares for an old veteran who is stuck on this godforsaken island...  
 Player: Magic  
 Seymour: The only magic-user on this isle is old Hyacinth.  
-Player: Tibia  
-Seymour: Oh, how I miss the crowded streets of Thais. I know one day I will get promoted and get a job at the castle... I must get out of here! The faster the better! It is people like you who are driving me mad.  
+Player: tibia
+Seymour: The world of Tibia is very large with tons of places to explore. Vast deserts, Caribbean islands, deep jungles, green meadows and jagged mountains await you!
 Player: Sell  
 Seymour: I sell the Key to Adventure for 5 gold! If you are interested, tell me that you want to buy the key.  
 Player: Key  
@@ -41,43 +43,207 @@ Seymour: Well I would like to send our king a little present, but I do not have 
 Player: Box  
 Seymour: Do you have a suitable present box for me?  
 Player: No  
-Seymour: HEY! You don't have one! Stop playing tricks on me or I will give some extra work!  
-Player: Weapon  
-Seymour: You need fine weapons to fight the tougher beasts. Unfortunately only the most basic weapons and armor are available here. You will have to fight some monsters to get a better weapon.  
+Seymour: HEY! You don't have one! Stop playing tricks on me or I'll give you some extra work!  
+Player: Weapon
+Seymour: The starter weapon, a club, won't get you far. You should earn some money and buy a better weapon such as a sabre from Obi's or Lee'Delle's shop. Simply ask for a trade.
 Player: Castle  
 Seymour: The castle of Thais is the greatest achievement in Tibian history.  
-Player: Dungeon  
-Seymour: There are some dungeons on this isle. You should strong enough to explore them now, but make sure to take a rope with you.  
-Player: Oracle / Vocation  
-Seymour: You will find the oracle upstairs. Talk to the oracle as soon as you have made level 8. Choose a vocation and a new home town, and you will be sent off to the continent.  
-Player: Rat  
-Seymour: Have you brought a dead rat to me to pick up your reward?  
+Player: Dungeon
+Seymour: You should not descend into dungeons without proper equipment. Once you are all prepared, ask the bridge guards for suitable monsters.
+Player: Oracle
+Seymour: The oracle is a mysterious being just upstairs. It will bring you to the Island of Destiny to choose your vocation once you are level 8.
+Player: Vocation
+Seymour: There are four vocations: knights, paladins, sorcerers and druids. You can choose your vocation once you are level 8 and have talked to the oracle.
+Player: Rat
+Seymour: To attack a rat, simply click on it in your battle list. Make sure that you have proper equipment, though! Also, I give you 2 gold coins for each dead rat.
+Player: dead rat
+Seymour: Have you brought a dead rat to me to pick up your reward?
 Player: No  
 Seymour: Go and find some rats to kill!  
-Player: Rookgaard  
-Seymour: Here on Rookgaard we have some people, a temple, some shops, a farm and an academy.  
+Player: rookgaard
+Seymour: Rookgaard is the name of this village as well as of the whole island. It belongs to the kingdom of Thais, in our world which is called Tibia.
 Player: People  
 Seymour: Well, there's me, Cipfried, Willie, Obi, Amber, Dallheim, Al Dee, Norma, and Hyacinth.  
 Player: Quentin  
 Seymour: He is responsible for the temple in Thais.  
-Player: Al Dee  
-Seymour: He is a shop owner in the northwestern part of the village.  
-Player: Amber  
-Seymour: A traveller from the main land. I wonder what brought her here, since no one comes here of his own free will.  
-Player: Cipfried  
-Seymour: A humble monk with healing powers, and a pupil of the great Quentin himself.  
-Player: Dallheim  
-Seymour: Oh good Dallheim! What a fighter he is! Without him we would be doomed.  
+Player: Al Dee
+Seymour: Al Dee has a general equipment store in the north-western part of the village. He sells useful stuff such as ropes.
+Player: Amber
+Seymour: A traveller from the main continent. I wonder what brought her here. No one comes here of his own free will.
+Player: Cipfried
+Seymour: A humble monk living in the temple south of here. He can heal you if you are wounded or poisoned.
+Player: Dallheim
+Seymour: He's the guard on the north bridge and a great fighter. He can show you monster locations. Just ask him about monsters!
 Player: Hyacinth  
 Seymour: A mysterious druid who lives somewhere in the wilderness. He sells small health potions just like Lily.  
-Player: Potions  
-Seymour: Use a small health potion in case of emergencies to fill up around 75 health points. You can buy them at Lily's shop. She also has antidote potions.  
-Player: Obi  
-Seymour: A cousin of Thais' smith Sam. He has a shop here where you can buy most stuff an adventurer needs.  
-Player: Willie  
-Seymour: Willie is a fine farmer, although he has short temper.  
-Player: Bye  
-Seymour: Good bye! And remember: No running up and down in the academy!  
+Player: Potions / potion
+Seymour: Use a small health potion in case of emergencies to fill up around 75 health points. You can buy them at Lily's shop. She also has antidote potions.
+Player: Obi
+Seymour: Obi sells and buys weapons. You can find his shop south of the academy.
+Player: Willie
+Seymour: Willie is a fine farmer, although he is short-tempered. He sells and buys food.
+Player: Bye / farewell
+Seymour: Good bye, Player! And remember: No running up and down in the academy!
 Player: Hi  
 Seymour: Hello, Player. What do you need?  
 Seymour: Good bye! And remember: No running up and down in the academy!  
+Player: Hints
+Seymour: Baking bread is rather complex. First of all you need a scythe to harvest wheat. Then you use the wheat with a millstone to get flour. ... This can be be used on water to get dough, which can be used on an oven to bake bread. Use milk instead of water to get cake dough.
+Player: bank
+Seymour: In a bank you can deposit your earned gold coins safely. Just go downstairs to Paulie and ask him to deposit your money.
+Player: Paulie
+Seymour: Yes, Paulie is very important. He is the local bank clerk.
+Player: deposit
+Seymour: Yes, depositing your money will keep it safe, so it is a good idea to store it in the bank. Of course, you can always withdraw it again.
+Player: Island of Destiny
+Seymour: This is an island with vocation teachers. You can learn all about the different vocations there once you are level 8.
+Player: knight
+Seymour: Knights are strong melee fighters. You will learn all about them once you are level 8 and reached the Island of Destiny.
+Player: druid
+Seymour: Druids are nature magic users and great healers. You will learn all about them once you are level 8 and reached the Island of Destiny.
+Player: sorcerer
+Seymour: Sorcerers are talented elemental magicians. You will learn all about them once you are level 8 and reached the Island of Destiny.
+Player: paladin
+Seymour: Paladins are swift distance fighters. You will learn all about them once you are level 8 and reached the Island of Destiny.
+Player: fight
+Seymour: You have to fight monsters to train your skills and level. If you lose health, eat food to regain it or use a potion.
+Player: equipment
+Seymour: Don't go hunting without proper equipment. You need at least a suitable weapon, armor, shield, rope and shovel. A torch is also good as well as legs, a helmet and shoes.
+Player: citizen
+Seymour: Most of the citizens here are merchants. You can give me the name of any non-player character and I will tell you something about him or her.
+Player: merchant
+Seymour: Merchants buy and sell goods. Just ask them for a trade to see what they offer or buy from you.
+Player: skills
+Seymour: The more you fight with a weapon, the better will be your skill handling this weapon. Don't worry about that right now though, this will become important once you have a vocation.
+Player: level
+Seymour: Once you gained enough experience for a level, you will advance. This means - among other things - more health points, a faster walking speed and more strength to carry things.
+Player: health
+Seymour: Your current health is shown by the red bar on the right side. Death awaits you if it goes down to zero.
+Player: death
+Seymour: Dying in Tibia is painful, so try to avoid it. You will lose part of your experience points and also equipment. Make sure your health always stays up!
+Player: experience
+Seymour: You gain experience when fighting monsters. You can take a look at your skill window to check your progress.
+Player: armor
+Seymour: The starter armor, a coat, does not protect you well. First of all, earn some money and try to get a sturdy leather armor from Dixi's or Lee'Delle's shop. Simply ask for a trade.
+Player: Dixi
+Seymour: Dixi sells and buys armors, shields, helmets and legs. You can find her shop south of the academy, just go up the stairs in Obi's shop.
+Player: Lee'Delle
+Seymour: Lee'Delle's shop is in the western part of town, on the premium side. She sells everything cheaper.
+Player: premium
+Seymour: Paying for your Tibia account will turn it into a premium account. This means access to more areas and functions of the game as well as other neat features.
+Player: shield
+Seymour: I fear you have to buy your first shield by yourself. A wooden shield from Dixi or Lee'Delle is a good choice.
+Player: helmet
+Seymour: A sturdy leather helmet is a good choice for a beginner. You can either buy it from Dixi and Lee'Delle, or, once you are strong enough, loot them from trolls.
+Player: legs
+Seymour: Leather legs might be a good basic protection. You can buy them from Dixi or Lee'Delle. Or, once you are strong enough, hunt trolls. They sometimes carry them in their loot.
+Player: loot
+Seymour: Once a monster is dead, you can select 'Open' on the corpse to check what's inside. Sometimes they carry money or other items which you can sell to merchants.
+Player: troll
+Seymour: Trolls are quite nasty monsters which you shouldn't face before level 3 or 4 depending on your equipment. Ask the bridge guards for their locations!
+Player: guard
+Seymour: The guards Dallheim and Zerbrus protect our village from monsters trying to enter. They also mark useful dungeon locations on your map.
+Player: Zerbrus
+Seymour: He's the guard on the west bridge and a great fighter. He can show you monster locations. Just ask him about monsters!
+Player: corpses
+Seymour: You can even sell some corpses! For example, you can sell fresh dead rats to Tom the tanner or me. He also buys other dead creatures, just ask him for a trade.
+Player: Tom
+Seymour: Tom the tanner buys fresh corpses, minotaur leather and paws. Always good to make some money if you can carry the corpses there fast enough.
+Player: trade
+Seymour: I personally don't have anything to trade, but you can ask merchants for a trade. That will open a window where you can see their offers and the things they buy from you.
+Player: money
+Seymour: Make money by killing monsters and picking up their loot. You can sell many of the things they carry.
+Player: antidote
+Seymour: Some monsters poison you. To heal poison, use an antidote potion on yourself. Buy them at Lily's store.
+Player: Lily
+Seymour: In the southern part of town, Lily sells potions which might come in handy once you are deep in a dungeon and need health.
+Player: Asralius
+Seymour: I rarely get to see him. Not sure what he's up to, I think most of the Rookgaard inhabitants haven't even met him. I think he's a good guy though.
+Player: bridge
+Seymour: There is a bridge to the north and one to the west which lead outside the village. You should only leave once you are well equipped and at least level 2.
+Player: equip
+Seymour: Don't go hunting without proper equipment. You need at least a suitable weapon, armor, shield, rope and shovel. A torch is also good as well as legs, a helmet and shoes.
+Player: Billy
+Seymour: Billy is Willie's cousin, but he has his farm on the premium side of the village.
+Player: food
+Seymour: Many monsters, such as rabbits or deer, are excellent food providers. You can also buy food from Willie or Billy, the farmers.
+
+(Recorded opening question; no follow-up response captured.)
+Player: destiny
+Seymour: Shall I try and take a guess at your destiny?
+Player: shoes
+Seymour: Leather boots are basic shoes which will protect you well. You can either buy them from Dixi and Lee'Delle, or, once you are strong enough, loot them from trolls.
+Player: rope
+Seymour: You definitely need a rope to progress in dungeons, else you might end up stuck. Buy one from Al Dee or Lee'Delle.
+Player: torch
+Seymour: A torch will provide you with light in dark dungeons. 'Use' it to light it. You can buy them from Al Dee or Lee'Delle.
+Player: fuck
+Seymour: For this remark I will wash your mouth with soap, young man!
+Player: how are you
+Seymour: Well, the king doesn't send troops anymore, the academy is dreadfully low on money, and the end of the world is pretty nigh. Apart from that I'm reasonably fine, I suppose.
+Player: hint
+Seymour: Always eat as much food as possible. This way, you'll regenerate health points for a longer period of time.
+Player: island
+Seymour: The island is separated into a premium side and a non-premium side. On both sides you will find dungeons, but the premium side tends to be a little less crowded with other players.
+Player: lesson
+Seymour: Oh, which lesson did you want to attend again? Was it Rookgaard, fighting, equipment, citizens, the academy or the oracle?
+Player: main
+Seymour: You can leave for mainland once you are level 8. To do so talk to the oracle.
+Player: Loui
+Seymour: Oh, let's not talk about Loui.
+Player: village
+Seymour: The most important places in this village are the temple, the different shops, the academy and the bridges.
+Player: Norma
+Seymour: Norma has recently opened a bar here meaning she sells drinks and snacks. Nothing of importance to you, young student.
+Player: Santiago
+Seymour: A fine and helpful man. Without him, many new adventurers would be quite clueless.
+Player: farm
+Seymour: The farms are west of here. You can buy and sell food there which you need to regain health.
+Player: shovel
+Seymour: A shovel is needed to dig some dungeon entrances open. 'Use' it on a loose stone pile to make a hole large enough to enter.
+Player: seymour
+Seymour: Sir Seymour, yes, that's me.
+Player: shop
+Seymour: We have a weapon and an armor shop south of the academy. Equipment such as ropes are sold to the north-west. Potions can be bought to the south. And then there are the farms.
+Player: sewer
+Seymour: One entrance to the sewers is south of this academy. Look for a sewer grate, then use it to climb down.
+Player: Thais
+Seymour: The city of Thais is reigned by King Tibianus. Of course, there are many other cities but you will learn about them later.
+Player: temple
+Seymour: The temple is the place to go when you are very low on health or poisoned. Ask Cipfried for a heal - he usually notices emergencies by himself.
+Player: Vascalir
+Seymour: He recently arrived from the mainland to help us with a few troubles we have here. If you want to know more, maybe just talk to him.
+Player: Zirella
+Seymour: This is Tom the tanner's mother. Other than that, I don't think she is of importance.
+
+(Observed enrollment invitation at levels 2 and 13; enrollment state was not recorded.)
+Player: Hi
+Seymour: Hello, Player. Welcome to the Academy of Rookgaard. May I sign you up as a student?
+
+(Recorded enrollment acceptance response; this isolated capture is not a continuous input/output log.)
+Player: yes
+Seymour: Brilliant! We need fine adventurers like you! If you are ready to learn, just ask me for a lesson. You can always ask for the differently coloured words - such as this one - to continue the lesson.
+
+(Researcher recorded this No as a reply to the enrollment invitation.)
+Player: No
+Seymour: Only nonsense on your mind, eh?
+
+(Recorded teaching response; preceding dialogue state was not recorded.)
+Player: this
+Seymour: Yes, you got it. Ask me for a lesson anytime.
+
+(Observed at level 2; quest state not recorded. This does not establish a level threshold.)
+Player: mission / quest
+Seymour: You are pretty inexperienced. I think killing rats is a suitable challenge for you. For each fresh dead rat I will give you two shiny coins of gold.
+
+(Observed at level 13 on another character; quest state not recorded.)
+Player: mission
+Seymour: Well, I would like to send our king a little present but I do not have a suitable box. If you find a nice box, please bring it to me.
+
+(Another observed hint reply; sequence position not recorded.)
+Player: Hints
+Seymour: 'Capacity' restricts the amount of things you can carry with you. It raises with each level.
+
+(Another observed hint reply; sequence position not recorded.)
+Player: Hints
+Seymour: Always have a look on your health bar. If you see that you do not regenerate health points anymore, eat something.
