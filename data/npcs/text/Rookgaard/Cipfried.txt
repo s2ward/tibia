@@ -204,4 +204,8 @@ Cipfried: The leader of a party has the option to distribute gathered experience
 Player: hint  
 Cipfried: There is nothing more I can tell you. If you are still in need of some hints, I can repeat them for you.  
 Player: bye / farewell  
-Cipfried: Farewell, Player!  
+Cipfried: Farewell, Player!
+
+(Observed in public chat; NPC-channel starting focus was not recorded.)
+Player: bye
+Cipfried: Well, bye then.
