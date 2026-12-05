@@ -4,7 +4,7 @@ Amber: What was that word again in Orcish language... hmm.
 Amber: I wish I could eat some salmon right now... best prepared in Liberty Bay style... yummy.
 Amber: Hey you! Are you an adventurer, too?
 Amber: <sings> Stormy weathers, stormy weathers... stormy weathers on the sea!
-Player: hi
+Player: hi / hello
 Amber: Oh hello, nice to see you Player. Are you here to hear some stories of my adventures or do you need help?
 Player: how are you
 Amber: I'm recovering from a sea passage.
@@ -14,6 +14,10 @@ Player: job
 Amber: I'm an explorer who seeks adventures.
 Player: time
 Amber: Sorry, I lost my watch in a storm.
+Player: castle
+Amber: If you travel to Thais, you really should visit the marvellous castle there.
+Player: premium
+Amber: I wouldn't want to miss being a premium adventurer. Everything is so much easier!
 Player: trade
 Amber: Oh, I'm sorry, but I'm not interested in buying or selling anything.
 Player: explore
@@ -26,17 +30,17 @@ Player: king
 Amber: King Tibianus is the ruler of Thais. The island of Rookgaard belongs to his kingdom.
 Player: Rookgaard
 Amber: It's a nice little island on which you can learn how to fight. I can see it in your eyes - you want to become a famous adventurer and explorer just like me!
-Player: adventures
+Player: adventures / adventure
 Amber: I fought fierce monsters, climbed the highest mountains, explored the deepest dungeons and crossed the sea on a raft.
-Player: monsters
+Player: monsters / monster
 Amber: Oh, I fought orcs, cyclopses, minotaurs, even dragons, and many other creatures.
-Player: cyclopses
+Player: cyclopses / cyclops
 Amber: I don't like the way they look at you. Their eye seems to pierce right through you. Creepy!
-Player: minotaurs
+Player: minotaurs / minotaur
 Amber: They are nasty monsters, particularly as they have distance fighters and mages in their clans. My backpack is handmade from minotaur leather.
-Player: dragons
+Player: dragons / dragon
 Amber: Their breath is so hot! I had to cut my hair after my last encounter with a dragon because the ends were all burnt. That's what you gotta deal with as a female adventurer!
-Player: orcs
+Player: orcs / orc
 Amber: Not the nicest guys you can encounter. I had some clashes with them and finally ended up being their prisoner for a few months.
 Player: prisoner / language
 Amber: I speak some Orcish words, not many though, just a few basics like 'yes' and 'no'.
@@ -54,9 +58,9 @@ Player: yes
 Amber: You don't have any salmon!
 Player: yes
 Amber: Thank you. Orcs call arrows 'pixo'.
-Player: dungeons
+Player: dungeons / dungeon
 Amber: I had no time to explore the dungeons of this isle yet, but I've seen two big caves in the East, and there is a ruined tower to the north-west. Oh, and there're the sewers.
-Player: sewers
+Player: sewers / sewer
 Amber: I like sewers. I made my very first battle experience in the sewers below Thais. The small sewer system of Rookgaard has some nasty rats to fight.
 Player: al dee
 Amber: I don't have much to say about him. I think he sells tools.
@@ -84,7 +88,7 @@ Player: seymour
 Amber: I think this poor guy was a bad choice as head of the academy.
 Player: academy
 Amber: A fine institution, but it needs definitely more funds from the king.
-Player: the oracle
+Player: the oracle / oracle
 Amber: The oracle is said to show you your destiny once you are level 8.
 Player: destiny
 Amber: You will find your destiny. I'm sure it's something big and important.
@@ -154,7 +158,7 @@ Player: backpack / outfit / addon
 Amber: Just in time! Your backpack is finished. Here you go, I hope you like it. Activate it for your citizen outfit.
 Player: backpack / outfit / addon
 Amber: Sorry, but I can only make one backpack per person, else I'd have to quit being an adventurer and open a leather manufacture.
-Player: bye
+Player: bye / farewell
 Amber: See you later, Player.
 Player: (vanish)
 Amber: Yeah, see you later.
