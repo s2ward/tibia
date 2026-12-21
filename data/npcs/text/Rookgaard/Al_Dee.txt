@@ -6,30 +6,42 @@ Al Dee: Tools and general equipment at Al Dee's!
 Player: Hi  
 Al Dee: Hello, hello, Player! Please come in, look, and buy! I'm a specialist for all sorts of tools. Just ask me for a trade to see my offers! You can also ask me for general hints about the game. ...  
 Al Dee: You can also ask me about each citizen of the isle.  
+Player: Hello  
+Al Dee: Hello, hello, Player! Please come in, look, and buy! I'm a specialist for all sorts of tools. Just ask me for a trade to see my offers! You can also ask me for general hints about the game. ...  
 Player: How Are You?  
 Al Dee: I'm fine. I'm so glad to have you here as my customer.  
-Player: Tools  
+Player: Tools / Equip / Equipment  
 Al Dee: As an adventurer, you should always have at least a backpack, a rope, a shovel, a weapon, an armor and a shield.  
-Player: offer  
+Player: Offer / Buy  
 Al Dee: Just ask me for a trade to see my offers.  
 Player: Trade  
-Al Dee: Take a look in the trade window to your right.  
-Player: Gold  
+Al Dee: Take a look in the trade window.  
+Player: Shop  
+Al Dee: Shops are places where you go to buy and sell stuff, of course. Most citizens around here are merchants.  
+Player: Bug  
+Al Dee: Bugs plague this isle, but my wares are bug-free, totally bug-free.  
+Player: Gold / Money  
 Al Dee: Well, no gold, no deal. Earn gold by fighting monsters and picking up the things they carry. Sell it to merchants to make profit!  
 Player: Backpack / Rope / Shovel  
-Al Dee: I am a merchant. What can I do for you?  
+Al Dee: Yes, I am selling that. Simply ask me for a trade to view all my offers.  
 Player: Weapon  
 Al Dee: Oh, I'm sorry, but I don't deal with weapons. That's Obi's or Lee'Delle's business. I could offer you a pick in exchange for a small axe if you should happen to own one.  
 Player: Armor / Shield  
-Al Dee: Armor and shields can be bought at Dixi's or at Lee'Delle's. Dixi runs that shop near Obi's.<br  
+Al Dee: Armor and shields can be bought at Dixi's or at Lee'Delle's. Dixi runs that shop near Obi's.  
 Player: Food  
 Al Dee: Hmm, the best address to look for food might be Willie or Billy. Norma also has some snacks for sale.  
-Player: Potions  
+Player: Potions / Antidote Potion  
 Al Dee: Sorry, I don't sell potions. You should visit Lily for that.  
-Player: Cookies / Fishing  
+Player: Fishing  
 Al Dee: I sell fishing rods and worms if you want to fish. Simply ask me for a trade.  
-Player: Cooking  
-Al Dee: I you want to find someone who may want to buy your cookies, you should meet Lily.  
+Player: Cooking / Cookies  
+Al Dee: If you want to find someone who may want to buy your cookies, you should meet Lily.  
+Player: Blueberry / Blueberries  
+Al Dee: Blueberries grow on bushes. They're quite common in Tibia. Just pick them from a bush if you need a snack!  
+Player: Chicken Feather  
+Al Dee: No thanks. Maybe Norma wants chicken feathers for her fancy hat.  
+Player: Honeycomb  
+Al Dee: No, I don't want that. But ask Norma. I heard she is searching for some glue for her hat.  
 Player: Fish  
 Al Dee: No thanks. I don't like fish.  
 Player: Torch  
@@ -38,8 +50,12 @@ Player: Worms
 Al Dee: I have enough worms myself and don't want any more. Use them for fishing.  
 Player: Bone  
 Al Dee: You better put that bone back there where you dug it out.  
-Player: Help  
+Player: Help / Info / Information  
 Al Dee: If you need general equipment, just ask me for a trade. I can also provide you with some general hints about the game.  
+Player: Hint  
+Al Dee: After you have killed a monster, you have 10 seconds in which the corpse is not moveable and no one else but you can loot it.  
+Player: Hint  
+Al Dee: Be careful when you approach three or more monsters because you only can block the attacks of two. In such a situation even a few rats can do severe damage or even kill you.  
 Player: Job  
 Al Dee: I'm a merchant. Just ask me for a trade to see my offers.  
 Player: Name  
@@ -54,13 +70,13 @@ Player: Sell
 Al Dee: Just ask me for a trade to see what I buy from you.  
 Player: Wares / Stuff  
 Al Dee: Just ask me for a trade to see my offers.  
-Player: Ck / Small Axe  
+Player: Pick / Small Axe / Ck  
 Al Dee: Picks are hard to come by. I trade them only in exchange for high quality small axes. Would you like to make that deal?  
-Player: No (depois de Pick / Small Axe  
+Player: No (after Pick or Small Axe)  
 Al Dee: Well, then don't.  
-Player: Yes (depois de Pick / Small Axe - sem um Small Axe  
+Player: Yes (after Pick or Small Axe, without a small axe)  
 Al Dee: Sorry, I am looking for a SMALL axe.  
-Player: Yes (depois de Pick / Small Axe - com um Small Axe  
+Player: Yes (after Pick or Small Axe, with a small axe)  
 Al Dee: Splendid! Here, take your pick.  
 Player: Dungeon  
 Al Dee: If you want to explore the dungeons such as the sewers, you have to equip yourself with the vital stuff I am selling. It's vital in the deepest sense of the word.  
@@ -68,7 +84,7 @@ Player: Sewers
 Al Dee: Oh, our sewer system is very primitive - it's so primitive that it's overrun by rats. But the stuff I sell is safe from them. Just ask me for a trade to see it!  
 Player: Vital  
 Al Dee: Well, vital means - necessary for you to survive!  
-Player: Rats  
+Player: Rats / Rat  
 Al Dee: Rats plague our sewers. You can sell fresh rat corpses to Seymour or Tom the tanner.  
 Player: Monsters  
 Al Dee: If you want to challenge monsters in the dungeons, you need some weapons and armor from the local merchants.  
@@ -78,11 +94,11 @@ Player: Tibia
 Al Dee: One day I will return to the continent as a rich, a very rich man!  
 Player: Rookgaard  
 Al Dee: On the island of Rookgaard you can gather important experiences to prepare yourself for mainland.  
-Player: Mainland  
+Player: Mainland / Main  
 Al Dee: Have you ever wondered what that 'main' is people are talking about? Well, once you've reached level 8, you should talk to the oracle. You can choose a profession afterwards and explore much more of Tibia.  
 Player: Profession  
 Al Dee: You will learn everything you need to know about professions once you've reached the Island of Destiny.  
-Player: Island of Destiny  
+Player: Island of Destiny / Destiny  
 Al Dee: The Island of Destiny can be reached via the oracle once you are level 8. This trip will help you choose your profession!  
 Player: Thais  
 Al Dee: Thais is a crowded town.  
@@ -103,11 +119,13 @@ Al Dee: This is a local farmer. If you need fresh food to regain your health, it
 Player: Cipfried  
 Al Dee: He is just an old monk. However, he can heal you if you are badly injured or poisoned.  
 Player: Dallheim  
-Al Dee: ome call him a hero. He protects the town from monsters.  
+Al Dee: Some call him a hero. He protects the town from monsters.  
 Player: Dixi  
 Al Dee: She's Obi's granddaughter and deals with armors and shields. Her shop is south west of town, close to the temple.  
 Player: Hyacinth  
 Al Dee: He mostly stays by himself. He's a hermit outside of town - good luck finding him.  
+Player: Lee'Delle  
+Al Dee: If you are a premium adventurer, you should check out Lee'Delle's shop. She lives in the western part of town, just across the bridge.  
 Player: Lily  
 Al Dee: She sells health potions and antidote potions. Also, she buys blueberries and cookies in case you find any.  
 Player: Loui  
@@ -122,7 +140,7 @@ Player: Santiago
 Al Dee: He dedicated his life to welcome newcomers to this island.  
 Player: Seymour  
 Al Dee: Seymour is a teacher running the academy. He has many important information about Tibia.  
-Player: The Oracle  
+Player: The Oracle / Oracle  
 Al Dee: You can find the oracle on the top floor of the academy, just above Seymour. Go there when you are level 8.  
 Player: Tom  
 Al Dee: He's the local tanner. You could try selling fresh corpses or leather to him.  
@@ -132,5 +150,5 @@ Player: Zerbrus
 Al Dee: Some call him a hero. He protects the town from monsters.  
 Player: Zirella  
 Al Dee: Poor old woman, her son Tom never visits her.  
-Player: Bye  
+Player: Bye / Farewell  
 Al Dee: Bye, bye Player.  
